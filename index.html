@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="connect-src https://api.anthropic.com https://api.openai.com https://generativelanguage.googleapis.com https://api.github.com">
+  <title>변호사시험 공부</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <script>if(/^https?:$/.test(location.protocol)){var manifest=document.createElement('link');manifest.rel='manifest';manifest.href='manifest.webmanifest';document.head.append(manifest);}</script>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header><a href="#home">변호사시험 공부</a><span>2027</span></header>
+  <main id="view" tabindex="-1" aria-live="polite"></main>
+  <div id="toast" role="status" hidden></div>
+  <nav aria-label="주 메뉴">
+    <a href="#home">홈</a><a href="#essay">기록형</a><a href="#quiz">객관식</a><a href="#library">자료실</a><a href="#settings">설정</a>
+  </nav>
+  <script src="js/core.js"></script><script src="js/store.js"></script>
+  <script src="js/ai.js"></script><script src="js/prompts.js"></script>
+  <script src="js/library.js"></script><script src="js/essay.js"></script>
+  <script src="js/problems.js"></script><script src="js/schedule.js"></script>
+  <script src="js/bank.js"></script><script src="js/quiz.js"></script><script src="js/home.js"></script>
+  <script src="js/sync.js"></script><script src="js/settings.js"></script>
+  <script>LP.start();</script>
+</body>
+</html>

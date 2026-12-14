@@ -1,0 +1,14 @@
+*
+!/index.html
+!/manifest.webmanifest
+!/icon.svg
+!/css/
+!/css/**
+!/js/
+!/js/**
+!/vendor/
+!/vendor/**
+!/fonts/
+!/fonts/**
+!/.gitignore
+!/.nojekyll
